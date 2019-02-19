@@ -13,7 +13,7 @@
         ## Subsystem 1
 |                     |Subsystem 1|          |            |
 |---------------------|-----------|----------|------------|
-|---------------------|Subsystem 2|SUbsystem 3|Subsystem 4|
+|                     |Subsystem 2|SUbsystem 3|Subsystem 4|
 |Energy Interaction   |           |           |           |
 |Material Interaction |           |           |           |
 |Data Interaction     |           |           |           |
@@ -29,7 +29,7 @@ Explanation:
 
 |                     |Subsystem 2|          |            |
 |---------------------|-----------|----------|------------|
-|---------------------|Subsystem 1|SUbsystem 3|Subsystem 4|
+|                     |Subsystem 1|SUbsystem 3|Subsystem 4|
 |Energy Interaction   |           |           |           |
 |Material Interaction |           |           |           |
 |Data Interaction     |           |           |           |
@@ -40,7 +40,7 @@ Explanation:
 ##Subsystem 3
 |                     |Subsystem 3|           |           |
 |---------------------|-----------|---------- |-----------|
-|---------------------|Subsystem 1|SUbsystem 2|Subsystem 4|
+|                     |Subsystem 1|SUbsystem 2|Subsystem 4|
 |Energy Interaction   |           |           |           |
 |Material Interaction |           |           |           |
 |Data Interaction     |           |           |           |
@@ -53,7 +53,7 @@ Explanation:
 
 |                     |Subsystem 4|           |            |
 |---------------------|-----------|---------- |------------|
-|---------------------|Subsystem 1|SUbsystem 2|Subsystem 3 |
+|                     |Subsystem 1|SUbsystem 2|Subsystem 3 |
 |Energy Interaction   |           |           |            |
 |Material Interaction |           |           |            |
 |Data Interaction     |           |           |            |
