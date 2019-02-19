@@ -4,10 +4,61 @@
 
 | SL.NO |    Sub System Name   |
 |-------|----------------------|
-|1.     | Shoe Identification  |                  |
+|1.     | Shoe Identification  |                  
 |2.     | Shoe Cleaning        |
 |3.     | Polishing the shoe   |
 |4.     | Dispense the shoe    |
 
 
+        ## Subsystem 1
+|                     |Subsystem 1|          |            |
+|---------------------|-----------|----------|------------|
+|---------------------|Subsystem 2|SUbsystem 3|Subsystem 4|
+|Energy Interaction   |           |           |           |
+|Material Interaction |           |           |           |
+|Data Interaction     |           |           |           |
+|Spatial Interaction  |           |           |           |
+
+Explanation:
+
+
+
+
+
+##Sub system 2
+
+|                     |Subsystem 2|          |            |
+|---------------------|-----------|----------|------------|
+|---------------------|Subsystem 1|SUbsystem 3|Subsystem 4|
+|Energy Interaction   |           |           |           |
+|Material Interaction |           |           |           |
+|Data Interaction     |           |           |           |
+|Spatial Interaction  |           |           |           |
+
+Explanation:
+
+##Subsystem 3
+|                     |Subsystem 3|           |           |
+|---------------------|-----------|---------- |-----------|
+|---------------------|Subsystem 1|SUbsystem 2|Subsystem 4|
+|Energy Interaction   |           |           |           |
+|Material Interaction |           |           |           |
+|Data Interaction     |           |           |           |
+|Spatial Interaction  |           |           |           |
+
+Explanation:
+
+
+##Subsystem 4
+
+|                     |Subsystem 4|           |            |
+|---------------------|-----------|---------- |------------|
+|---------------------|Subsystem 1|SUbsystem 2|Subsystem 3 |
+|Energy Interaction   |           |           |            |
+|Material Interaction |           |           |            |
+|Data Interaction     |           |           |            |
+|Spatial Interaction  |           |           |            |
+
+
+Explanation:
 
